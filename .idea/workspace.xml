@@ -4,19 +4,60 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="f78f84d6-e340-4158-8755-f2da768c73b7" name="Changes" comment="" />
+=======
+    <list default="true" id="b88ead6c-30e6-4f35-b1e1-29dfd1fee56f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/MainRunnerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/controller/AuthenticationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/db/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/db/UsersDB.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/domain/AuthenticationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/dto/AuthenticationRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/sample/service/authentication/dto/AuthenticationResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/start_my_application.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/sample/service/authentication/HttpRequestUnitTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/sample/service/authentication/SmokeUnitTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/sample/service/authentication/TestingWebApplicationTests.java" afterDir="false" />
+    </list>
+>>>>>>> def4fa4 (Ajout du projet)
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+<<<<<<< HEAD
+=======
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+>>>>>>> def4fa4 (Ajout du projet)
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
+<<<<<<< HEAD
   "associatedIndex": 5
 }]]></component>
   <component name="ProjectId" id="33T4pJDSkoONmDY9CO4tDgCmkQC" />
+=======
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="33T7XCutafBaSLi8CSHy0ELRxVh" />
+>>>>>>> def4fa4 (Ajout du projet)
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -24,7 +65,25 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+<<<<<<< HEAD
     "RunOnceActivity.ShowReadmeOnStart": "true",
+=======
+    "JUnit.HttpRequestUnitTest.executor": "Run",
+    "JUnit.TestingWebApplicationTests.contextLoading.executor": "Debug",
+    "JUnit.TestingWebApplicationTests.executor": "Run",
+    "Maven.authentication-service [clean].executor": "Run",
+    "Maven.authentication-service [compile].executor": "Run",
+    "Maven.authentication-service [install].executor": "Run",
+    "Maven.authentication-service [org.apache.maven.plugins:maven-install-plugin:3.1.2:install].executor": "Run",
+    "Maven.authentication-service [test].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.MainRunnerApplication.executor": "Run",
+>>>>>>> def4fa4 (Ajout du projet)
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -32,10 +91,75 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+<<<<<<< HEAD
     "onboarding.tips.debug.path": "/Users/inesbenmajed/Desktop/M2/DevOps/TD1/src/Main.java",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+=======
+    "onboarding.tips.debug.path": "/Users/inesbenmajed/Desktop/M2/DevOps/authentication-service/src/main/java/org/sample/devops/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.HttpRequestUnitTest">
+    <configuration name="HttpRequestUnitTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="authentication-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.sample.service.authentication.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.sample.service.authentication" />
+      <option name="MAIN_CLASS_NAME" value="org.sample.service.authentication.HttpRequestUnitTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestingWebApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="authentication-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.sample.service.authentication.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.sample.service.authentication" />
+      <option name="MAIN_CLASS_NAME" value="org.sample.service.authentication.TestingWebApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestingWebApplicationTests.contextLoading" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="authentication-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.sample.service.authentication.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.sample.service.authentication" />
+      <option name="MAIN_CLASS_NAME" value="org.sample.service.authentication.TestingWebApplicationTests" />
+      <option name="METHOD_NAME" value="contextLoading" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.HttpRequestUnitTest" />
+        <item itemvalue="JUnit.TestingWebApplicationTests.contextLoading" />
+        <item itemvalue="JUnit.TestingWebApplicationTests" />
+      </list>
+    </recent_temporary>
+  </component>
+>>>>>>> def4fa4 (Ajout du projet)
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -47,12 +171,21 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
+<<<<<<< HEAD
       <changelist id="f78f84d6-e340-4158-8755-f2da768c73b7" name="Changes" comment="" />
       <created>1759327911390</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1759327911390</updated>
       <workItem from="1759327912445" duration="1172000" />
+=======
+      <changelist id="b88ead6c-30e6-4f35-b1e1-29dfd1fee56f" name="Changes" comment="" />
+      <created>1759329245407</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759329245407</updated>
+      <workItem from="1759329246537" duration="5960000" />
+>>>>>>> def4fa4 (Ajout du projet)
     </task>
     <servers />
   </component>
